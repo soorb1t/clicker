@@ -1,0 +1,48 @@
+body {
+    background-color: aqua;
+}
+
+.baton {
+    display: flex;
+    gap: 30px;
+}
+
+.bt1 {
+    padding: 10px;
+    border-radius: 10px;
+    background-color: greenyellow;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+    border: 2px solid black;
+    transition: transform 0.2s ease;
+}
+
+.bt2 {
+    padding: 10px;
+    border-radius: 10px;
+    background-color: greenyellow;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+    border: 2px solid black;
+    transition: transform 0.2s ease;
+}
+
+.bt1:hover {
+    transform: scale(1.05);
+    background-color: aliceblue;
+}
+
+.bt2:hover {
+    transform: scale(1.05);
+    background-color: aliceblue;
+}
+
+.bt1:active {
+    transform: scale(0.95);
+    background-color: red;
+}
+
+.bt2:active {
+    transform: scale(0.95);
+    background-color: red;
+}
